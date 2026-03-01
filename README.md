@@ -1,34 +1,57 @@
 # Simulador de Propagación de Sonido y Calor
 
-Este es un simulador interactivo basado en la web para visualizar la resolución numérica de Ecuaciones Diferenciales Parciales (EDP) fundamentales en la física.
+Este proyecto es una herramienta interactiva diseñada para visualizar la resolución numérica de Ecuaciones Diferenciales Parciales (EDP) fundamentales en la física: la **Ecuación del Calor** (Difusión) y la **Ecuación de Onda** (Propagación).
 
-## 🚀 Funcionalidades
+## 💡 ¿Para qué sirve?
 
-- **Simulación de Propagación de Sonido (Ecuación de Onda):** Visualiza cómo viajan las perturbaciones mecánicas en el aire, incluyendo reflexiones e interferencias.
-- **Simulación de Transferencia de Calor (Ecuación de Difusión):** Observa cómo se disipa la energía térmica en un medio homogéneo.
-- **Interacción en Tiempo Real:** Dibuja directamente en el simulador para crear fuentes de calor o pulsos de sonido.
-- **Parámetros Ajustables:** Controla la velocidad de propagación ($c$) y la difusividad térmica ($\alpha$).
+El simulador permite entender fenómenos físicos complejos de forma visual e intuitiva:
 
-## 🛠️ Tecnologías
+1.  **Propagación de Sonido (Ecuación de Onda):** Modela cómo una perturbación mecánica viaja a través del aire. Puedes observar cómo las ondas rebotan en los bordes, interfieren entre sí y se propagan radialmente desde el punto de origen.
+2.  **Transferencia de Calor (Ecuación de Difusión):** Modela cómo se distribuye la energía térmica en un material. Permite ver cómo el calor fluye de las zonas calientes a las frías hasta alcanzar el equilibrio térmico.
 
-- **React + TypeScript:** Interfaz de usuario reactiva y tipado fuerte.
-- **Vite:** Herramienta de construcción ultra rápida.
-- **Canvas API:** Renderizado de alto rendimiento para el cálculo numérico de 128x128 puntos.
-- **Método de Diferencias Finitas (FDM):** Motor matemático para resolver las EDPs en tiempo real.
-
-## 📦 Instalación y Uso
-
-1. Instalar dependencias:
-   ```bash
-   npm install
-   ```
-
-2. Iniciar el simulador en modo desarrollo:
-   ```bash
-   npm run dev
-   ```
-
-3. Abrir en el navegador: `http://localhost:5173`
+El sistema utiliza el **Método de Diferencias Finitas (FDM)** para calcular miles de estados físicos por segundo en un grid de 128x128 puntos.
 
 ---
-Desarrollado como una herramienta educativa para la visualización de fenómenos físicos complejos.
+
+## 💻 Cómo ejecutarlo en otra PC
+
+Para ejecutar este proyecto en cualquier computadora, sigue estos pasos:
+
+### 📋 Requisitos Previos
+Debes tener instalado **Node.js** (versión 18 o superior). Puedes descargarlo en [nodejs.org](https://nodejs.org/).
+
+### 🛠️ Pasos para la Ejecución
+
+1.  **Descargar el código:**
+    Si usas Git, clona el repositorio:
+    ```bash
+    git clone https://github.com/TU_USUARIO/simulador-propagacion-sonido-calor.git
+    cd simulador-propagacion-sonido-calor
+    ```
+    *(Si descargaste el ZIP, extráelo y abre una terminal en esa carpeta).*
+
+2.  **Instalar las dependencias:**
+    Este paso descarga todas las librerías necesarias (React, Vite, TypeScript):
+    ```bash
+    npm install
+    ```
+
+3.  **Iniciar el servidor de desarrollo:**
+    ```bash
+    npm run dev
+    ```
+
+4.  **Ver el simulador:**
+    La terminal te dará un enlace (normalmente `http://localhost:5173`). Cópialo y pégalo en tu navegador favorito.
+
+---
+
+## 🎮 Controles del Simulador
+
+- **Click y Arrastrar:** Genera calor o pulsos de sonido en el área de simulación.
+- **Selector de Ecuación:** Cambia entre el modelo de Calor o el de Sonido/Onda.
+- **Deslizadores:** Ajusta la velocidad de propagación ($c$) o la difusividad térmica ($\alpha$) en tiempo real.
+- **Botón Limpiar:** Reinicia el sistema a un estado de equilibrio (cero).
+
+---
+Desarrollado para la educación y visualización científica.
